@@ -1,0 +1,84 @@
+<div class="wrap">
+  <section class="hero">
+    <h1>Small tools you reach with one key.</h1>
+    <p class="lede">SquarePegIT makes Stash and Snapper for Windows and Mac. Each one waits in the background until you press its shortcut. Try the keys below.</p>
+  </section>
+
+  <section class="template" aria-label="Apps">
+    <article class="slot slot--stash" data-app="stash">
+      <div class="band"><span class="legend">Stash</span><span class="legend">Clipboard history</span></div>
+      <div class="slot-body">
+        <div class="well">
+          <div class="keyset" data-os-only="win">
+            <button type="button" class="key key--wide" data-trigger="stash" aria-label="Press Ctrl plus Shift plus V to open Stash">Ctrl</button>
+            <span class="plus" aria-hidden="true">+</span>
+            <button type="button" class="key key--wide" data-trigger="stash" tabindex="-1" aria-hidden="true">Shift</button>
+            <span class="plus" aria-hidden="true">+</span>
+            <button type="button" class="key key--letter" data-trigger="stash" data-tint="stash" tabindex="-1" aria-hidden="true">V</button>
+          </div>
+          <div class="keyset" data-os-only="mac" hidden>
+            <button type="button" class="key key--sym" data-trigger="stash" aria-label="Press Shift Command V to open Stash">⇧</button>
+            <button type="button" class="key key--sym" data-trigger="stash" tabindex="-1" aria-hidden="true">⌘</button>
+            <button type="button" class="key key--letter" data-trigger="stash" data-tint="stash" tabindex="-1" aria-hidden="true">V</button>
+          </div>
+        </div>
+        <h2><img src="/assets/img/stash-icon.png" width="256" height="256" alt=""><a href="/stash/">Stash</a></h2>
+        <p>Everything you copy, kept. Search it, pin it to a board and paste it again, on your PC, your Mac and your iPhone.</p>
+        <ul class="facts">
+          <li><span class="legend">On</span> Windows · Mac · iPhone</li>
+          <li><span class="legend">Price</span> $9.99, free 14-day trial on Windows; free on iPhone</li>
+        </ul>
+        <div class="stores">
+          {{store stash.microsoft|Windows|Microsoft Store|win}}
+          {{store stash.mac|Mac|Mac App Store|mac}}
+        </div>
+      </div>
+    </article>
+
+    <article class="slot slot--snap" data-app="snapper">
+      <div class="band"><span class="legend">Snapper</span><span class="legend">Screenshots &amp; recording</span></div>
+      <div class="slot-body">
+        <div class="well">
+          <div class="keyset" data-os-only="win">
+            <button type="button" class="key key--wide" data-trigger="snapper" data-tint="snap" aria-label="Press Print Screen to open Snapper">PrtSc<small>Print Screen</small></button>
+          </div>
+          <div class="keyset" data-os-only="mac" hidden>
+            <button type="button" class="key key--sym" data-trigger="snapper" aria-label="Press Option Shift 1 to open Snapper">⌥</button>
+            <button type="button" class="key key--sym" data-trigger="snapper" tabindex="-1" aria-hidden="true">⇧</button>
+            <button type="button" class="key key--letter" data-trigger="snapper" data-tint="snap" tabindex="-1" aria-hidden="true">1</button>
+          </div>
+        </div>
+        <h2><img src="/assets/img/snapper-icon.png" width="256" height="256" alt=""><a href="/snapper/">Snapper</a></h2>
+        <p>Capture an area, a window, a whole screen or a long scrolling page, then mark it up, pin it or turn it into a video.</p>
+        <ul class="facts">
+          <li><span class="legend">On</span> Windows · Mac</li>
+          <li><span class="legend">Price</span> $9.99</li>
+        </ul>
+        <div class="stores">
+          {{store snapper.microsoft|Windows|Microsoft Store|win}}
+          {{store snapper.mac|Mac|Mac App Store|mac}}
+        </div>
+      </div>
+    </article>
+  </section>
+  <p class="try" style="margin-top:18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+    <span>Showing keys for</span>
+    <span class="os-switch" role="group" aria-label="Keyboard"><button type="button" data-os-set="win" aria-pressed="true">Windows</button><button type="button" data-os-set="mac" aria-pressed="false">Mac</button></span>
+  </p>
+
+  <section class="section">
+    <div class="maker">
+      <div class="section-head" style="margin:0">
+        <h2>A one-person software shop.</h2>
+        <p>SquarePegIT is the name behind Stash and Snapper. Each app is built to work the same way on Windows and Mac, so moving between computers doesn't mean learning a tool twice.</p>
+        <p>Both are sold only through the Microsoft Store and Apple's App Store, so installing, updating and refunds work the way you already know.</p>
+      </div>
+      <ul class="promises">
+        <li><span class="cap">None</span><span>No accounts to make or sign in to.</span></li>
+        <li><span class="cap">None</span><span>No ads, analytics or tracking.</span></li>
+        <li><span class="cap">Yours</span><span>Your clips and captures stay on your devices, or in your own iCloud or OneDrive if you sync.</span></li>
+        <li><span class="cap">Once</span><span>Pay once. No subscriptions.</span></li>
+      </ul>
+    </div>
+  </section>
+</div>

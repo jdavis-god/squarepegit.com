@@ -1,0 +1,92 @@
+<div class="wrap" data-app="stash">
+  <section class="p-hero">
+    <div class="keys-block" style="gap:22px">
+      <div class="p-title"><img src="/assets/img/stash-icon.png" width="256" height="256" alt=""><h1>Stash</h1></div>
+      <p class="lede">Clipboard history for Windows, Mac and iPhone. Everything you copy is kept, ready to search and paste again.</p>
+    </div>
+    <div class="keys-block">
+      <div class="well">
+        <div class="keyset" data-os-only="win">
+          <button type="button" class="key key--wide" data-trigger="stash" aria-label="Press Ctrl plus Shift plus V to see Stash">Ctrl</button>
+          <span class="plus" aria-hidden="true">+</span>
+          <button type="button" class="key key--wide" data-trigger="stash" tabindex="-1" aria-hidden="true">Shift</button>
+          <span class="plus" aria-hidden="true">+</span>
+          <button type="button" class="key key--letter" data-trigger="stash" data-tint="stash" tabindex="-1" aria-hidden="true">V</button>
+        </div>
+        <div class="keyset" data-os-only="mac" hidden>
+          <button type="button" class="key key--sym" data-trigger="stash" aria-label="Press Shift Command V to see Stash">⇧</button>
+          <button type="button" class="key key--sym" data-trigger="stash" tabindex="-1" aria-hidden="true">⌘</button>
+          <button type="button" class="key key--letter" data-trigger="stash" data-tint="stash" tabindex="-1" aria-hidden="true">V</button>
+        </div>
+      </div>
+      <p class="try">Press it now, or click the keys.</p>
+    </div>
+    <div class="stores">
+      {{store stash.microsoft|Windows|Microsoft Store|win}}
+      {{store stash.mac|Mac|Mac App Store|mac}}
+      {{store stash.iphone|iPhone · free|App Store|phone}}
+    </div>
+    <p class="price-line"><b>$9.99</b> once on Windows and Mac. Try it free for 14 days on Windows first. Free on iPhone.</p>
+  </section>
+
+  <section class="section" style="padding-top:clamp(24px,4vw,48px)">
+    <div class="reel" tabindex="0" aria-label="Screenshots">
+      <figure><img src="/assets/img/stash-02-search.png" width="1440" height="810" loading="lazy" alt="Typing in Stash's search box filters the history as you type."><figcaption>Type to search everything you've copied.</figcaption></figure>
+      <figure><img src="/assets/img/stash-03-pinboards.png" width="1440" height="810" loading="lazy" alt="A Stash pinboard holding saved snippets."><figcaption>Keep the things you paste often on pinboards.</figcaption></figure>
+      <figure><img src="/assets/img/stash-04-preview.png" width="1440" height="810" loading="lazy" alt="Stash showing a large preview of a copied item."><figcaption>Preview any item before you paste it.</figcaption></figure>
+      <figure><img src="/assets/img/stash-05-sync.png" width="1440" height="810" loading="lazy" alt="Stash's sync settings with iCloud and OneDrive."><figcaption>Sync through iCloud or OneDrive.</figcaption></figure>
+    </div>
+    <p class="sample-note">Screenshots from Stash for Windows, with sample data.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Everything it does, on one card.</h2>
+      <p>Stash sits in the notification area on Windows and the menu bar on Mac. These are the default keys; change any of them in Settings.</p>
+    </div>
+    <div class="card">
+      <div class="card-head"><span class="legend">Stash · quick reference</span></div>
+      <table class="ref">
+        <thead><tr><th scope="col">Do this</th><th scope="col">Windows</th><th scope="col">Mac</th></tr></thead>
+        <tbody>
+          <tr><td>Open your history<span>Pick an item and press Enter to paste it.</span></td><td data-os="Windows"><span class="combo"><kbd class="cap">Ctrl</kbd><kbd class="cap">Shift</kbd><kbd class="cap">V</kbd></span></td><td data-os="Mac"><span class="combo"><kbd class="cap">⇧</kbd><kbd class="cap">⌘</kbd><kbd class="cap">V</kbd></span></td></tr>
+          <tr><td>Paste one of the last nine<span>While the history is open.</span></td><td data-os="Windows"><span class="combo"><kbd class="cap">Ctrl</kbd><kbd class="cap">1</kbd><i>to</i><kbd class="cap">9</kbd></span></td><td data-os="Mac"><span class="combo"><kbd class="cap">⌘</kbd><kbd class="cap">1</kbd><i>to</i><kbd class="cap">9</kbd></span></td></tr>
+          <tr><td>Paste as plain text<span>Hold Shift as you paste.</span></td><td data-os="Windows"><span class="combo"><kbd class="cap">Shift</kbd><kbd class="cap">Enter</kbd></span></td><td data-os="Mac"><span class="combo"><kbd class="cap">⇧</kbd><kbd class="cap">Return</kbd></span></td></tr>
+          <tr><td>Search<span>Just start typing.</span></td><td data-os="Windows"><span class="combo"><i>type</i></span></td><td data-os="Mac"><span class="combo"><i>type</i></span></td></tr>
+          <tr><td>Switch pinboards</td><td data-os="Windows"><span class="combo"><kbd class="cap">Ctrl</kbd><kbd class="cap">←</kbd><kbd class="cap">→</kbd></span></td><td data-os="Mac"><span class="combo"><kbd class="cap">⌘</kbd><kbd class="cap">←</kbd><kbd class="cap">→</kbd></span></td></tr>
+          <tr><td>Paste Stack<span>Copy several things, then paste them in order.</span></td><td data-os="Windows"><span class="combo"><kbd class="cap">Ctrl</kbd><kbd class="cap">Alt</kbd><kbd class="cap">C</kbd></span></td><td data-os="Mac"><span class="combo"><kbd class="cap">⇧</kbd><kbd class="cap">⌘</kbd><kbd class="cap">C</kbd></span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Copy on one device, paste on another.</h2>
+      <p>Your history syncs through your own cloud storage, never through a SquarePegIT server.</p>
+    </div>
+    <div class="sync">
+      <div class="node"><span class="legend" style="color:var(--stash)">Windows</span><h3>Your PC</h3><p>Syncs with Mac and iPhone through iCloud, and between PCs through OneDrive or any synced folder.</p></div>
+      <div class="link" aria-hidden="true"></div>
+      <div class="node node--cloud"><span class="legend" style="color:var(--stash)">Your account</span><h3>iCloud</h3><p>Your private iCloud storage, under your Apple Account. SquarePegIT can't see it.</p></div>
+      <div class="link" aria-hidden="true"></div>
+      <div class="node"><span class="legend" style="color:var(--stash)">Mac · iPhone</span><h3>Your Apple devices</h3><p>The same history on your Mac, and on your iPhone with the Stash keyboard.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="two">
+      <div class="section-head" style="margin:0">
+        <h2>Private by default.</h2>
+        <p>Stash has no account and no analytics. Your history stays on your devices and in your own iCloud or OneDrive. Copies from password managers are skipped by default.</p>
+        <p><a href="/privacy/stash/">Read the Stash privacy policy</a></p>
+      </div>
+      <ul class="plain-list">
+        <li><b>Windows</b>Windows 10 (version 1809 or later) and Windows 11. $9.99 from the Microsoft Store, with a 14-day free trial.</li>
+        <li><b>Mac</b>macOS 15.4 or later. $9.99 from the Mac App Store.</li>
+        <li><b>iPhone</b>iOS 18 or later. Free from the App Store, with a keyboard for pasting from your history.</li>
+        <li><b>Help</b><a href="/support/#stash">Stash questions and support</a></li>
+      </ul>
+    </div>
+  </section>
+</div>
