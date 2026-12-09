@@ -84,7 +84,7 @@ const STORES = {
         <div class="dim" data-close></div>
         <p class="stage-note">This is Stash's clipboard history (sample data). Press ${winKeys} to close.</p>
         <div class="drawer" role="dialog" aria-label="Stash clipboard history, sample">
-          <img src="${base}assets/img/stash-drawer.png" width="2400" height="258" alt="Stash's history drawer: a search box, pinboards named Work, Snippets and Home, and a row of copied items including an email, a link, an image, code, a colour and a table.">
+          <img src="${base}assets/img/stash-drawer.png" width="2400" height="258" alt="Stash's history drawer: a search box, shelves named Work, Snippets and Home, and a row of copied items including an email, a link, an image, code, a colour and a table.">
         </div>`;
     } else {
       stage.innerHTML = `
