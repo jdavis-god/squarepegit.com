@@ -406,7 +406,6 @@ main { display: block; }
 .shot .sel {
   position: absolute; inset: 0;
   border: 1.5px dashed rgba(255, 255, 255, 0.9);
-  background: rgba(255, 255, 255, 0.06);
   background: transparent;
   box-shadow: 0 0 0 200vmax rgba(8, 8, 10, 0.55);
   transform: scale(0.02);

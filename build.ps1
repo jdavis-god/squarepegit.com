@@ -40,7 +40,7 @@ function Layout([string]$title, [string]$desc, [string]$path, [string]$body, [st
 <meta property="og:title" content="$title">
 <meta property="og:description" content="$desc">
 <meta property="og:url" content="$canonical">
-<meta name="theme-color" content="#e4e5e1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#e3e6ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/img/favicon.png" type="image/png">
 <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>

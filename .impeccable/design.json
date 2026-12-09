@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T19:52:04.954Z",
+  "title": "Design System: SquarePegIT",
+  "extensions": {
+    "colorMeta": {
+      "page": {
+        "role": "neutral",
+        "displayName": "Deck Grey",
+        "canonical": "oklch(92.4% 0.006 255.5)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#404244",
+          "#5f6165",
+          "#808286",
+          "#a3a5a8",
+          "#c8c9cb",
+          "#eeeeef"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Template Sheet",
+        "canonical": "oklch(96.9% 0.005 258.3)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242526",
+          "#414244",
+          "#606164",
+          "#818285",
+          "#a4a5a7",
+          "#c8c9ca",
+          "#eeeeef"
+        ]
+      },
+      "cap": {
+        "role": "neutral",
+        "displayName": "Keycap White",
+        "canonical": "oklch(99.4% 0.002 247.8)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#414242",
+          "#606162",
+          "#818283",
+          "#a4a5a6",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "cap-edge": {
+        "role": "neutral",
+        "displayName": "Cap Edge",
+        "canonical": "oklch(83.1% 0.013 255.5)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#232528",
+          "#3f4247",
+          "#5d6269",
+          "#7d838a",
+          "#a1a5ab",
+          "#c7c9cd",
+          "#edeef0"
+        ]
+      },
+      "cap-skirt": {
+        "role": "neutral",
+        "displayName": "Cap Skirt",
+        "canonical": "oklch(75.5% 0.016 257.2)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232528",
+          "#3e4248",
+          "#5c626b",
+          "#7c838c",
+          "#a1a5ac",
+          "#c6c9ce",
+          "#edeef0"
+        ]
+      },
+      "well": {
+        "role": "neutral",
+        "displayName": "Key Well",
+        "canonical": "oklch(84.7% 0.012 259.8)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242528",
+          "#3f4247",
+          "#5d6168",
+          "#7e838a",
+          "#a2a5ab",
+          "#c7c9cc",
+          "#eeeef0"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Legend Ink",
+        "canonical": "oklch(19.9% 0.003 145.5)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#414241",
+          "#606160",
+          "#818381",
+          "#a4a5a4",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "oklch(40.2% 0.009 124.7)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252523",
+          "#41433f",
+          "#60625d",
+          "#81837e",
+          "#a4a6a2",
+          "#c8c9c7",
+          "#eeeeee"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "rgba(21, 22, 21, 0.16)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#414241",
+          "#606160",
+          "#818381",
+          "#a4a5a4",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Rule",
+        "canonical": "rgba(21, 22, 21, 0.55)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#414241",
+          "#606160",
+          "#818381",
+          "#a4a5a4",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "page-dark": {
+        "role": "neutral",
+        "displayName": "Deck Black",
+        "canonical": "oklch(15.5% 0.002 286.2)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424243",
+          "#616162",
+          "#828283",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      },
+      "sheet-dark": {
+        "role": "neutral",
+        "displayName": "Template Sheet (dark)",
+        "canonical": "oklch(21.0% 0.006 285.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252526",
+          "#424244",
+          "#616164",
+          "#828286",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeeef"
+        ]
+      },
+      "cap-dark": {
+        "role": "neutral",
+        "displayName": "Keycap Charcoal",
+        "canonical": "oklch(27.0% 0.007 285.9)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424245",
+          "#616165",
+          "#828287",
+          "#a4a5a8",
+          "#c9c9cb",
+          "#eeeeef"
+        ]
+      },
+      "cap-edge-dark": {
+        "role": "neutral",
+        "displayName": "Cap Edge (dark)",
+        "canonical": "oklch(32.7% 0.011 285.8)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#414146",
+          "#606067",
+          "#818288",
+          "#a4a4a9",
+          "#c9c9cc",
+          "#eeeeef"
+        ]
+      },
+      "cap-skirt-dark": {
+        "role": "neutral",
+        "displayName": "Cap Skirt (dark)",
+        "canonical": "oklch(19.3% 0.008 285.6)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#424245",
+          "#616166",
+          "#828287",
+          "#a4a4a8",
+          "#c9c9cb",
+          "#eeeeef"
+        ]
+      },
+      "well-dark": {
+        "role": "neutral",
+        "displayName": "Key Well (dark)",
+        "canonical": "oklch(12.9% 0.003 286.0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Legend Ink (dark)",
+        "canonical": "oklch(95.7% 0.004 106.5)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424240",
+          "#61615f",
+          "#828280",
+          "#a5a5a3",
+          "#c9c9c8",
+          "#eeeeee"
+        ]
+      },
+      "ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Secondary Ink (dark)",
+        "canonical": "oklch(72.6% 0.007 115.8)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#42423f",
+          "#61625d",
+          "#82837e",
+          "#a5a5a2",
+          "#c9c9c7",
+          "#eeeeee"
+        ]
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Rule (dark)",
+        "canonical": "rgba(241, 241, 238, 0.14)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424240",
+          "#61615f",
+          "#828280",
+          "#a5a5a3",
+          "#c9c9c8",
+          "#eeeeee"
+        ]
+      },
+      "rule-strong-dark": {
+        "role": "neutral",
+        "displayName": "Strong Rule (dark)",
+        "canonical": "rgba(241, 241, 238, 0.5)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424240",
+          "#61615f",
+          "#828280",
+          "#a5a5a3",
+          "#c9c9c8",
+          "#eeeeee"
+        ]
+      },
+      "spit": {
+        "role": "primary",
+        "displayName": "Template Orange",
+        "canonical": "oklch(53.3% 0.151 44.8)",
+        "tonalRamp": [
+          "#130804",
+          "#3d1a08",
+          "#6d2b04",
+          "#a23d00",
+          "#c8602b",
+          "#dc8f6d",
+          "#edbda8",
+          "#fceae2"
+        ]
+      },
+      "spit-dark": {
+        "role": "primary",
+        "displayName": "Template Orange (dark)",
+        "canonical": "oklch(75.0% 0.167 50.5)",
+        "tonalRamp": [
+          "#140803",
+          "#3e1901",
+          "#702900",
+          "#a53a00",
+          "#cc5e00",
+          "#df8f5f",
+          "#efbda1",
+          "#fdeae0"
+        ]
+      },
+      "spit-fill": {
+        "role": "primary",
+        "displayName": "Template Orange Fill",
+        "canonical": "oklch(67.3% 0.182 46.7)",
+        "tonalRamp": [
+          "#140703",
+          "#411600",
+          "#742300",
+          "#ac3000",
+          "#d45600",
+          "#e58b5d",
+          "#f3bba0",
+          "#ffe9df"
+        ]
+      },
+      "stash": {
+        "role": "secondary",
+        "displayName": "Stash Violet",
+        "canonical": "oklch(47.3% 0.217 286.5)",
+        "tonalRamp": [
+          "#0a0918",
+          "#231b4d",
+          "#402c8c",
+          "#603dd1",
+          "#7e63f9",
+          "#9f94fe",
+          "#c4c1ff",
+          "#ececff"
+        ]
+      },
+      "stash-dark": {
+        "role": "secondary",
+        "displayName": "Stash Violet (dark)",
+        "canonical": "oklch(71.7% 0.163 293.2)",
+        "tonalRamp": [
+          "#0c0915",
+          "#271d42",
+          "#463378",
+          "#6849b2",
+          "#886bd8",
+          "#a897e6",
+          "#cac2f2",
+          "#efecfe"
+        ]
+      },
+      "stash-fill": {
+        "role": "secondary",
+        "displayName": "Stash Violet Fill",
+        "canonical": "oklch(51.9% 0.228 288.3)",
+        "tonalRamp": [
+          "#0b0819",
+          "#25194f",
+          "#43298f",
+          "#6437d5",
+          "#835ffd",
+          "#a292ff",
+          "#c6c0ff",
+          "#edebff"
+        ]
+      },
+      "snap": {
+        "role": "tertiary",
+        "displayName": "Snapper Coral-Raspberry",
+        "canonical": "oklch(53.5% 0.198 11.0)",
+        "tonalRamp": [
+          "#160608",
+          "#440f1b",
+          "#7a102f",
+          "#b40545",
+          "#dd3e65",
+          "#ed7e90",
+          "#f9b4bc",
+          "#ffe7e9"
+        ]
+      },
+      "snap-dark": {
+        "role": "tertiary",
+        "displayName": "Snapper Coral-Raspberry (dark)",
+        "canonical": "oklch(72.6% 0.178 7.1)",
+        "tonalRamp": [
+          "#150609",
+          "#41121f",
+          "#741b36",
+          "#ac2150",
+          "#d34a70",
+          "#e68298",
+          "#f4b6c1",
+          "#ffe8eb"
+        ]
+      },
+      "snap-fill": {
+        "role": "tertiary",
+        "displayName": "Snapper Fill",
+        "canonical": "oklch(59.2% 0.219 10.6)",
+        "tonalRamp": [
+          "#160508",
+          "#460a1a",
+          "#7e002e",
+          "#bb0043",
+          "#e42f63",
+          "#f4788e",
+          "#fdb1bb",
+          "#ffe6e9"
+        ]
+      },
+      "on-fill": {
+        "role": "neutral",
+        "displayName": "On Fill",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The one page headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads."
+      },
+      "slot-title": {
+        "displayName": "Slot Title",
+        "purpose": "Product name in a template slot, beside its app icon."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Node and sub-section heads."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Line under the display headline, secondary ink, max 46ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running copy, 68ch measure."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Facts, captions, footer, template-top line."
+      },
+      "label": {
+        "displayName": "Label Legend",
+        "purpose": "Uppercase wide-tracked field and strip legends."
+      },
+      "keycap": {
+        "displayName": "Keycap",
+        "purpose": "Legends on small caps."
+      },
+      "key-legend": {
+        "displayName": "Large Key Legend",
+        "purpose": "Modifier words on large shortcut keys."
+      },
+      "key-letter": {
+        "displayName": "Large Key Letter",
+        "purpose": "Single letters and symbols on large keys."
+      }
+    },
+    "shadows": [
+      {
+        "name": "keycap-skirt",
+        "value": "0 4px 0 var(--cap-skirt), 0 7px 12px -4px var(--shade)",
+        "purpose": "Small keycaps at rest."
+      },
+      {
+        "name": "keycap-pressed",
+        "value": "0 1px 0 var(--cap-skirt), 0 2px 4px -2px var(--shade)",
+        "purpose": "Pressed keycap, with translateY(3px)."
+      },
+      {
+        "name": "key-large",
+        "value": "inset 0 1px 0 rgba(255,255,255,0.07), 0 7px 0 var(--cap-skirt), 0 12px 22px -8px var(--shade)",
+        "purpose": "Large shortcut keys at rest."
+      },
+      {
+        "name": "key-large-pressed",
+        "value": "0 2px 0 var(--cap-skirt), 0 3px 6px -3px var(--shade)",
+        "purpose": "Pressed large key, with translateY(5px)."
+      },
+      {
+        "name": "store",
+        "value": "0 4px 0 color-mix(in srgb, var(--ink) 55%, var(--cap-skirt)), 0 8px 16px -8px var(--shade)",
+        "purpose": "Live store buttons."
+      },
+      {
+        "name": "well-inset",
+        "value": "inset 0 3px 8px var(--shade)",
+        "purpose": "Recessed tray under large keys."
+      },
+      {
+        "name": "sheet",
+        "value": "0 1px 0 var(--cap-edge), 0 30px 60px -40px var(--shade)",
+        "purpose": "Template strip sheet."
+      },
+      {
+        "name": "logo-plate",
+        "value": "0 1px 0 var(--cap-edge), 0 6px 14px -8px var(--shade)",
+        "purpose": "White logo plate in the header."
+      },
+      {
+        "name": "screenshot",
+        "value": "0 20px 40px -28px var(--shade)",
+        "purpose": "Real app screenshots in the reel."
+      },
+      {
+        "name": "shade-light",
+        "value": "rgba(20, 22, 18, 0.16)",
+        "purpose": "--shade on light."
+      },
+      {
+        "name": "shade-dark",
+        "value": "rgba(0, 0, 0, 0.55)",
+        "purpose": "--shade on dark."
+      }
+    ],
+    "motion": [
+      {
+        "name": "key-travel",
+        "value": "90ms ease-out",
+        "purpose": "Keycap and store-button press: translateY plus skirt collapse."
+      },
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The app answering: drawer slide, selection draw, toolbar rise."
+      },
+      {
+        "name": "dim",
+        "value": "260ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Page dim behind the Stash drawer."
+      },
+      {
+        "name": "drawer",
+        "value": "420ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Stash drawer slides up from the bottom."
+      },
+      {
+        "name": "selection-draw",
+        "value": "520ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Snapper selection scales in; corners, size tag and toolbar follow at 380-460ms delays."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0ms",
+        "purpose": "prefers-reduced-motion: all transitions zeroed, end states shown."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "phone",
+        "value": "560px"
+      },
+      {
+        "name": "small-phone",
+        "value": "480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Keycap",
+      "kind": "button",
+      "refersTo": "keycap",
+      "description": "Small pressable cap for nav, policy tabs and reference combos.",
+      "html": "<a class=\"ds-cap\" href=\"#\">Stash</a> <a class=\"ds-cap ds-cap-current\" href=\"#\" aria-current=\"page\">Snapper</a>",
+      "css": ".ds-cap{display:inline-grid;place-items:center;min-width:44px;height:44px;padding:0 0.85em;text-decoration:none;cursor:pointer;background:var(--cap, #fcfdfe);color:var(--ink, #151615);border:1px solid var(--cap-edge, #c2c8d0);border-radius:10px;box-shadow:0 4px 0 var(--cap-skirt, #a9b0ba),0 7px 12px -4px var(--shade, rgba(20,22,18,0.16));font:650 0.875rem/1 Archivo,system-ui,sans-serif;letter-spacing:0.04em;transition:transform 90ms ease-out,box-shadow 90ms ease-out;} .ds-cap:hover{border-color:var(--rule-strong, rgba(21,22,21,0.55));} .ds-cap:active{transform:translateY(3px);box-shadow:0 1px 0 var(--cap-skirt, #a9b0ba),0 2px 4px -2px var(--shade, rgba(20,22,18,0.16));} .ds-cap:focus-visible{outline:3px solid var(--spit-fill, #ec6a12);outline-offset:3px;} .ds-cap-current{color:var(--spit, #b04805);}"
+    },
+    {
+      "name": "Large Shortcut Keys in Well",
+      "kind": "custom",
+      "refersTo": "key-large",
+      "description": "The real default shortcut that summons an app, at keyboard scale, in a recessed well; action key in the product colour.",
+      "html": "<div class=\"ds-well\"><button class=\"ds-key ds-key-wide\">Ctrl</button><span class=\"ds-plus\">+</span><button class=\"ds-key ds-key-wide\">Shift</button><span class=\"ds-plus\">+</span><button class=\"ds-key ds-key-letter\">V</button></div>",
+      "css": ".ds-well{display:inline-flex;align-items:center;gap:12px;padding:18px 20px 24px;border-radius:18px;background:var(--well, #c8cdd5);box-shadow:inset 0 3px 8px var(--shade, rgba(20,22,18,0.16));} .ds-plus{color:var(--ink-2, #474944);font:600 1.25rem Archivo,system-ui,sans-serif;} .ds-key{display:grid;align-content:start;justify-items:start;min-width:80px;height:80px;padding:12px 14px;border-radius:14px;background:var(--cap, #fcfdfe);border:1px solid var(--cap-edge, #c2c8d0);color:var(--ink, #151615);font:650 1rem/1 Archivo,system-ui,sans-serif;letter-spacing:0.03em;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,0.07),0 7px 0 var(--cap-skirt, #a9b0ba),0 12px 22px -8px var(--shade, rgba(20,22,18,0.16));transition:transform 90ms ease-out,box-shadow 90ms ease-out;} .ds-key-wide{min-width:120px;} .ds-key-letter{justify-items:center;align-content:center;font-size:2.25rem;font-weight:600;color:var(--stash, #5b34cc);} .ds-key:active{transform:translateY(5px);box-shadow:0 2px 0 var(--cap-skirt, #a9b0ba),0 3px 6px -3px var(--shade, rgba(20,22,18,0.16));} .ds-key:focus-visible{outline:3px solid var(--spit-fill, #ec6a12);outline-offset:3px;border-radius:14px;}"
+    },
+    {
+      "name": "Store Button (live)",
+      "kind": "button",
+      "refersTo": "store-button",
+      "description": "A store key: solid ink face, platform label over store name, 3px press.",
+      "html": "<a class=\"ds-store\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h14l-1 12H6z\"/><path d=\"M9 8V6a3 3 0 0 1 6 0v2\"/></svg><span><small>Windows</small><b>Microsoft Store</b></span></a>",
+      "css": ".ds-store{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:8px 18px 8px 14px;border-radius:12px;background:var(--ink, #151615);color:var(--page, #e3e6ea);text-decoration:none;font-family:Archivo,system-ui,sans-serif;box-shadow:0 4px 0 color-mix(in srgb,var(--ink, #151615) 55%,var(--cap-skirt, #a9b0ba)),0 8px 16px -8px var(--shade, rgba(20,22,18,0.16));transition:transform 90ms ease-out,box-shadow 90ms ease-out;} .ds-store svg{width:24px;height:24px;flex:none;} .ds-store span{display:grid;line-height:1.15;} .ds-store small{font-size:0.6875rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;opacity:0.8;} .ds-store b{font-size:1.0625rem;font-weight:700;} .ds-store:active{transform:translateY(3px);box-shadow:0 1px 0 var(--cap-skirt, #a9b0ba);} .ds-store:focus-visible{outline:3px solid var(--spit-fill, #ec6a12);outline-offset:3px;}"
+    },
+    {
+      "name": "Store Button (unlit)",
+      "kind": "button",
+      "refersTo": "store-button-unlit",
+      "description": "Drawn but not pressable yet: dashed outline, no skirt, coming soon.",
+      "html": "<a class=\"ds-store-unlit\" aria-disabled=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"5\" width=\"16\" height=\"11\" rx=\"1.5\"/><path d=\"M2 19h20\"/></svg><span><small>Mac · coming soon</small><b>Mac App Store</b></span></a>",
+      "css": ".ds-store-unlit{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:8px 18px 8px 14px;border-radius:12px;background:transparent;color:var(--ink-2, #474944);border:1.5px dashed var(--rule-strong, rgba(21,22,21,0.55));font-family:Archivo,system-ui,sans-serif;cursor:default;} .ds-store-unlit svg{width:24px;height:24px;} .ds-store-unlit span{display:grid;line-height:1.15;} .ds-store-unlit small{font-size:0.6875rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;opacity:0.8;} .ds-store-unlit b{font-size:1.0625rem;font-weight:700;}"
+    },
+    {
+      "name": "Template Slot",
+      "kind": "card",
+      "refersTo": "template-sheet",
+      "description": "A product slot on the template sheet: colour band with white legend, then name, copy and labelled facts.",
+      "html": "<article class=\"ds-sheet\"><div class=\"ds-band\">Clipboard history</div><div class=\"ds-slot\"><h2>Stash</h2><p>Everything you copy, kept.</p><ul class=\"ds-facts\"><li><span>On</span> Windows · Mac · iPhone</li><li><span>Price</span> $9.99</li></ul></div></article>",
+      "css": ".ds-sheet{max-width:440px;background:var(--sheet, #f3f5f8);border:1px solid var(--rule, rgba(21,22,21,0.16));border-radius:22px;overflow:hidden;box-shadow:0 1px 0 var(--cap-edge, #c2c8d0),0 30px 60px -40px var(--shade, rgba(20,22,18,0.16));font-family:Archivo,system-ui,sans-serif;color:var(--ink, #151615);} .ds-band{padding:10px 34px;background:var(--stash-fill, #6b3fe0);color:#fff;font-size:0.8125rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;} .ds-slot{padding:22px 40px 26px;display:grid;gap:12px;} .ds-slot h2{margin:0;font-size:2.25rem;font-weight:750;letter-spacing:-0.025em;line-height:1.08;} .ds-slot p{margin:0;color:var(--ink-2, #474944);} .ds-facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;padding:0;list-style:none;font-size:0.9375rem;} .ds-facts span{color:var(--ink-2, #474944);font-size:0.6875rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;margin-right:6px;}"
+    },
+    {
+      "name": "Reference Card",
+      "kind": "card",
+      "refersTo": "reference-card",
+      "description": "Shortcut table on the sheet: label header, hairline rows, keycap combos.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-head\">Stash · quick reference</div><table class=\"ds-ref\"><thead><tr><th>Action</th><th>Windows</th></tr></thead><tbody><tr><td>Open Stash<span>Show the history drawer</span></td><td><kbd class=\"ds-k\">Ctrl</kbd> <kbd class=\"ds-k\">Shift</kbd> <kbd class=\"ds-k\">V</kbd></td></tr></tbody></table></div>",
+      "css": ".ds-card{background:var(--sheet, #f3f5f8);border:1px solid var(--rule-strong, rgba(21,22,21,0.55));border-radius:22px;overflow:hidden;font-family:Archivo,system-ui,sans-serif;color:var(--ink, #151615);} .ds-card-head{padding:14px 24px;border-bottom:1px solid var(--rule-strong, rgba(21,22,21,0.55));font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;} .ds-ref{width:100%;border-collapse:collapse;} .ds-ref th,.ds-ref td{text-align:left;padding:14px 24px;border-bottom:1px solid var(--rule, rgba(21,22,21,0.16));} .ds-ref th{font-size:0.6875rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2, #474944);font-weight:700;padding-block:10px;} .ds-ref td:first-child{font-weight:600;} .ds-ref td span{display:block;font-weight:400;color:var(--ink-2, #474944);font-size:0.9375rem;} .ds-k{display:inline-grid;place-items:center;min-width:32px;height:32px;padding:0 0.6em;font-size:0.8125rem;background:var(--cap, #fcfdfe);color:var(--ink, #151615);border:1px solid var(--cap-edge, #c2c8d0);border-radius:10px;font:650 0.875rem/1 Archivo,system-ui,sans-serif;letter-spacing:0.04em;transition:transform 90ms ease-out,box-shadow 90ms ease-out;box-shadow:0 3px 0 var(--cap-skirt, #a9b0ba);}"
+    },
+    {
+      "name": "Segmented Switch",
+      "kind": "nav",
+      "refersTo": "switch-option-active",
+      "description": "Pill track for Windows/Mac keys and the system/light/dark theme switch.",
+      "html": "<span class=\"ds-switch\" role=\"group\"><button aria-pressed=\"true\">Windows</button><button aria-pressed=\"false\">Mac</button></span>",
+      "css": ".ds-switch{display:inline-flex;border:1px solid var(--rule, rgba(21,22,21,0.16));border-radius:999px;padding:3px;background:var(--sheet, #f3f5f8);} .ds-switch button{font:600 0.8125rem/1 Archivo,system-ui,sans-serif;border:0;background:transparent;color:var(--ink-2, #474944);padding:8px 14px;border-radius:999px;cursor:pointer;} .ds-switch button[aria-pressed=\"true\"]{background:var(--ink, #151615);color:var(--page, #e3e6ea);} .ds-switch button:focus-visible{outline:3px solid var(--spit-fill, #ec6a12);outline-offset:3px;}"
+    },
+    {
+      "name": "Promise Rows",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Hairline-divided rows pairing an orange field legend with plain text; the system list form instead of cards.",
+      "html": "<ul class=\"ds-rows\"><li><span>Account</span>None needed.</li><li><span>Tracking</span>No ads, analytics or tracking.</li></ul>",
+      "css": ".ds-rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule, rgba(21,22,21,0.16));font-family:Archivo,system-ui,sans-serif;color:var(--ink, #151615);} .ds-rows li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--rule, rgba(21,22,21,0.16));} .ds-rows span{min-width:92px;color:var(--spit, #b04805);font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Function-Key Template",
+    "overview": "The site is the plastic shortcut strip power users kept above their keyboards: a printed sheet with colour-coded legends, die-cut corners and thin rule boxes, with real keycaps poking through it. Each app is introduced by the key you press to summon it, and pressing that key (or clicking the cap) makes the app answer on the page. Nothing floats; everything is either printed on the sheet, sunk into a well, or standing up as a pressable key.\n\nThe material is keyboard plastic in two finishes. Light is a cool pale-grey deck with white caps, crisp shadowed skirts and near-black legends. Dark is a black keyboard with charcoal caps and white legends. The house and each product carry one legend colour, the way a printed template codes its function rows. Density is moderate and tactile: big caps at real keyboard scale, short copy, facts set as labelled fields rather than feature cards.\n\nLight and dark are both first-class and follow the system by default, with a three-position slide switch (system, light, dark) in the header. Motion is mechanical first, then the app's own entrance: a key travels down in 90ms, then a drawer slides or a selection draws with an ease-out-expo curve. Reduced motion shows end states.",
+    "keyCharacteristics": [
+      "Real keycaps (skirted, pressable, 3-5px travel) are the primary interactive object, used for nav, shortcuts and reference combos.",
+      "A sheet with die-cut rounded corners, hairline rule boxes and dashed perforations holds the product slots.",
+      "Legend colour codes identity: orange for SquarePegIT, violet for Stash, coral-raspberry for Snapper.",
+      "One family, Archivo, from 800-weight headlines down to wide-tracked uppercase legends.",
+      "Cool neutrals only; no cream, no gradients outside real screenshots and app icons."
+    ],
+    "rules": [
+      {
+        "name": "The Legend Code Rule",
+        "body": "Orange is SquarePegIT, violet is Stash, coral-raspberry is Snapper. A product colour appears only on that product's keys, bands, labels and diagrams; never borrow one product's colour for another or for generic emphasis.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink-and-Fill Rule",
+        "body": "Every legend colour has a text-safe ink and a solid fill. Ink is for text on the deck and sheet and lightens in dark mode; fill is for solid areas carrying white legends and stays constant across themes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cool Plastic Rule",
+        "body": "Neutrals stay cool grey on light and neutral near-black on dark. No cream or warm paper, and no colour gradients except inside real screenshots and app icons.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Archivo is the only typeface. Hierarchy comes from weight (400 to 800), size and tracking, never from a second family.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed Legend Rule",
+        "body": "Uppercase wide-tracked labels name a field (\"On\", \"Price\", \"Account\") or head a strip or card (\"Stash · quick reference\"). They do not sit above headlines as kickers.",
+        "section": "typography"
+      },
+      {
+        "name": "The Skirt Rule",
+        "body": "Hard offset shadows belong only to things you can press: keycaps, large keys and store buttons. Every press is translateY plus skirt collapse in 90ms ease-out. Sheets, cards and nodes never get a hard shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Well Rule",
+        "body": "Large shortcut keys never sit loose on the sheet; they stand in a recessed well.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Dashed Means Not-Yet Rule",
+        "body": "A dashed outline on a control means drawn but not pressable (an unlit store key). Solid face plus skirt means live.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do introduce every app by its real default shortcut, rendered as large keys in a well, with the action key in the product's legend colour.",
+      "Do give every pressable control a skirt and a 90ms press (translateY 3px for caps and store buttons, 5px for large keys).",
+      "Do use the ink variant of a legend colour for text and the fill variant only for solid bands, dots and borders carrying white legends.",
+      "Do set facts as labelled fields (uppercase label legend plus plain value) and lists as hairline-divided rows.",
+      "Do ship both themes from the same tokens and default to the system setting, with the system/light/dark switch in the header.",
+      "Do honour reduced motion by showing end states with no transitions."
+    ],
+    "donts": [
+      "Don't use a floating device mockup or a grid of feature cards; the template strip and reference card carry that job.",
+      "Don't put hard offset shadows on sheets, cards or nodes; they belong only to pressable keys.",
+      "Don't use cream, warm paper tones or decorative gradients; gradients appear only inside real screenshots and app icons.",
+      "Don't introduce a second typeface.",
+      "Don't use a product's legend colour outside that product, or the orange fill as a text colour.",
+      "Don't place uppercase label legends above headlines as kickers.",
+      "Don't link store buttons anywhere but the official stores; an unlinked store stays an unlit dashed key."
+    ]
+  }
+}
