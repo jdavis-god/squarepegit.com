@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/img/favicon.png" type="image/png">
 <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=202612091452">
+<link rel="stylesheet" href="/assets/site.css?v=202612091708">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
@@ -68,13 +68,13 @@
 <p><em>Last updated: December 9, 2026</em></p>
 <p>Stash is a clipboard manager published by SquarePegIT. This policy covers Stash for macOS and Stash for iPhone, including the Stash keyboard, and explains what they do with your information. It is published at <a href="https://squarepegit.com/privacy/stash/">https://squarepegit.com/privacy/stash/</a>. In short: <strong>your clipboard stays on your devices and in your own private iCloud database. We don't collect it, see it, or sell it.</strong></p>
 <h3 id="what-stash-stores">What Stash stores</h3>
-<p><strong>On your Mac,</strong> Stash checks the clipboard for new copies while it's running and saves the text, rich text, links, images, colors and file references you copy. Along with each item it saves the name and icon of the app you copied from and your Mac's name, so you can tell items apart. For copied files, Stash saves the file's location and name, not the file itself (a single copied image file is saved as an image). History is kept in a local database in your user Library (<code>~/Library/Application Support</code>). You choose how long it's kept (Settings › General › Keep History: a day, week, month, year or forever); items you save to a pinboard are always kept.</p>
+<p><strong>On your Mac,</strong> Stash checks the clipboard for new copies while it's running and saves the text, rich text, links, images, colors and file references you copy. Along with each item it saves the name and icon of the app you copied from and your Mac's name, so you can tell items apart. For copied files, Stash saves the file's location and name, not the file itself (a single copied image file is saved as an image). History is kept in a local database in your user Library (<code>~/Library/Application Support</code>). You choose how long it's kept (Settings › General › Keep Items For: a day, week, month, year or forever); items you save to a shelf are always kept. The Mac App Store version keeps the same database inside its sandbox container (<code>~/Library/Containers/com.jdavis.stash</code>).</p>
 <p><strong>On your iPhone,</strong> Stash saves what's on the clipboard when you open the app (you can turn this off in Settings › Save clipboard when opening Stash), and anything you paste, drop or share into it. iOS asks before Stash reads the clipboard unless you allow it in iOS Settings. History is kept in a shared container on your iPhone (an App Group) so the Stash keyboard can show it. Stash for iPhone doesn't delete old items on its own; if you also use Stash on a Mac, the Mac's Keep History setting applies to your synced history.</p>
 <h3 id="passwords-and-private-copies-mac">Passwords and private copies (Mac)</h3>
 <p>By default, Stash for Mac does <strong>not</strong> save copies that apps mark as confidential or temporary, such as passwords copied from a password manager, and it ignores everything copied from common password managers (including Keychain Access, Passwords, 1Password, Bitwarden, Keeper, LastPass, Dashlane, Proton Pass and KeePassXC). You can change these settings and add or remove ignored apps in Settings › Privacy. You can also pause saving at any time from the menu bar.</p>
 <p>Stash for iPhone doesn't apply these filters: it saves whatever is on the clipboard when you open it, if that setting is on.</p>
 <h3 id="icloud-sync">iCloud sync</h3>
-<p>If you're signed in to iCloud, Stash syncs your history and pinboards between your Mac and iPhone through your own private iCloud database, provided by Apple. Everything Stash stores, as described above, is synced, including source app names and device names. Only you can read it, and the developer has no access to it. Apple's handling of that data is covered by Apple's privacy policy. Apple also sends silent notifications to your devices to tell Stash when there are changes to sync.</p>
+<p>If you're signed in to iCloud, Stash syncs your history and shelves between your Mac and iPhone through your own private iCloud database, provided by Apple. Everything Stash stores, as described above, is synced, including source app names and device names. Only you can read it, and the developer has no access to it. Apple's handling of that data is covered by Apple's privacy policy. Apple also sends silent notifications to your devices to tell Stash when there are changes to sync.</p>
 <p>Sync is on by default. You can turn it off on your Mac in Settings › General › iCloud sync (it takes effect when you restart Stash). Stash for iPhone syncs whenever iCloud is available to it.</p>
 <h3 id="the-stash-keyboard-iphone">The Stash keyboard (iPhone)</h3>
 <p>The Stash keyboard asks for <strong>Full Access</strong>, because iOS requires it before a keyboard can read data shared with its app. Stash uses it only to read your clipboard history from the shared container and to copy images to the clipboard when you tap one. The keyboard:</p>
@@ -107,8 +107,8 @@
 <p>Stash isn't directed at children under 13 and doesn't knowingly collect information from them.</p>
 <h3 id="removing-your-data">Removing your data</h3>
 <ul>
-<li><strong>Mac:</strong> <strong>Erase History…</strong> in Settings › General removes every item that isn't on a pinboard, on all your synced devices. You can also delete single items or pinboards. Moving Stash to the Trash doesn't remove your history; to remove it, delete the <code>Stash.store</code> files and the <code>.Stash_SUPPORT</code> folder in <code>~/Library/Application Support</code>.</li>
-<li><strong>iPhone:</strong> delete single items or pinboards from the app (deletions sync to your other devices). Deleting the Stash app also deletes the keyboard and the history stored on your iPhone.</li>
+<li><strong>Mac:</strong> <strong>Clear History…</strong> in Settings › General removes every item that isn't on a shelf, on all your synced devices. You can also delete single items or shelves; when you delete a shelf, Stash asks whether to delete its items too or move them back to your history. Moving Stash to the Trash doesn't remove your history. To remove it, delete the <code>Stash.store</code> files and the <code>.Stash_SUPPORT</code> folder in <code>~/Library/Application Support</code> or, for the Mac App Store version, the <code>~/Library/Containers/com.jdavis.stash</code> folder.</li>
+<li><strong>iPhone:</strong> delete single items or shelves from the app (deletions sync to your other devices). Deleting the Stash app also deletes the keyboard and the history stored on your iPhone.</li>
 <li><strong>iCloud:</strong> to remove synced history, delete Stash's data from iCloud (Settings › [your name] › iCloud › Manage Storage › Stash on your iPhone, or System Settings › [your name] › iCloud › Manage on your Mac).</li>
 </ul>
 <h3 id="changes-and-contact">Changes and contact</h3>
@@ -127,6 +127,6 @@
     </nav>
   </div>
 </footer>
-<script src="/assets/site.js?v=202612091452"></script>
+<script src="/assets/site.js?v=202612091708"></script>
 </body>
 </html>
