@@ -2,7 +2,7 @@
 const STORES = {
   "stash.microsoft": "",
   "stash.mac": "",
-  "stash.iphone": "",
+  "stash.iphone": "https://apps.apple.com/app/id6845277029",
   "snapper.microsoft": "",
   "snapper.mac": ""
 };
