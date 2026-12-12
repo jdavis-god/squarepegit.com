@@ -31,6 +31,9 @@ colors:
   snap: "#c41d50"
   snap-dark: "#ff6f93"
   snap-fill: "#e0245e"
+  voy: "#0b5f59"
+  voy-dark: "#5fd0c3"
+  voy-fill: "#0e6e68"
   on-fill: "#ffffff"
 typography:
   display:
@@ -225,7 +228,7 @@ Cool keyboard greys and charcoals carry everything; three legend colours code th
 - **On Fill** (on-fill): white legends on the product bands and the white logo plate.
 
 ### Named Rules
-**The Legend Code Rule.** Orange is SquarePegIT, violet is Stash, coral-raspberry is Snapper. A product colour appears only on that product's keys, bands, labels and diagrams; never borrow one product's colour for another or for generic emphasis.
+**The Legend Code Rule.** Orange is SquarePegIT, violet is Stash, coral-raspberry is Snapper, teal is Voyagent (from its icon). Voyagent has no keyboard shortcut, so its well holds a printed, non-pressable Forward key (`.key--still`) for its one action, forwarding a confirmation. A product colour appears only on that product's keys, bands, labels and diagrams; never borrow one product's colour for another or for generic emphasis.
 
 **The Ink-and-Fill Rule.** Every legend colour has a text-safe ink and a solid fill. Ink is for text on the deck and sheet and lightens in dark mode; fill is for solid areas carrying white legends and stays constant across themes.
 

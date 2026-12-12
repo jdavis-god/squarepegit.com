@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SquarePegIT: small tools you reach with one key</title>
-<meta name="description" content="SquarePegIT makes Stash, a clipboard manager, and Snapper, a screenshot and screen recording tool, for Windows and Mac.">
+<meta name="description" content="SquarePegIT makes Stash, a clipboard manager, and Snapper, a screenshot and screen recording tool, for Windows and Mac, and Voyagent, a trip organizer for iPhone and iPad.">
 <link rel="canonical" href="https://squarepegit.com/">
 <meta property="og:title" content="SquarePegIT: small tools you reach with one key">
-<meta property="og:description" content="SquarePegIT makes Stash, a clipboard manager, and Snapper, a screenshot and screen recording tool, for Windows and Mac.">
+<meta property="og:description" content="SquarePegIT makes Stash, a clipboard manager, and Snapper, a screenshot and screen recording tool, for Windows and Mac, and Voyagent, a trip organizer for iPhone and iPad.">
 <meta property="og:url" content="https://squarepegit.com/">
 <meta name="theme-color" content="#e3e6ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/img/favicon.png" type="image/png">
 <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=202612121657">
+<link rel="stylesheet" href="/assets/site.css?v=202612121848">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
@@ -24,6 +24,7 @@
     <nav class="nav" aria-label="Main">
       <a class="cap cap--sm" href="/stash/">Stash</a>
       <a class="cap cap--sm" href="/snapper/">Snapper</a>
+      <a class="cap cap--sm" href="/voyagent/">Voyagent</a>
       <a class="cap cap--sm" href="/support/">Support</a>
       <div class="theme" role="group" aria-label="Appearance">
         <button type="button" data-theme-set="system" aria-pressed="true" title="Match system"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><span class="sr-only">Match system</span></button>
@@ -37,7 +38,7 @@
 <div class="wrap">
   <section class="hero">
     <h1>Small tools you reach with one key.</h1>
-    <p class="lede">Stash and Snapper wait in the background on Windows and Mac until you press their shortcut. Try the keys below.</p>
+    <p class="lede">Stash and Snapper wait in the background on Windows and Mac until you press their shortcut. Try the keys below. Voyagent keeps your trips on your iPhone, one forwarded email at a time.</p>
   </section>
 
   <section class="template" aria-label="Apps">
@@ -98,20 +99,41 @@
         </div>
       </div>
     </article>
+    <article class="slot slot--voy" data-app="voyagent">
+      <div class="band"><span class="legend">Trips &amp; travel</span></div>
+      <div class="slot-body">
+        <div class="well">
+          <div class="keyset">
+            <span class="key key--wide key--still" data-tint="voy" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l6 6-6 6"/><path d="M20 11H10a6 6 0 0 0-6 6v2"/></svg><small>FORWARD</small></span>
+          </div>
+        </div>
+        <div class="slot-main">
+          <h2><img src="/assets/img/voyagent-icon.png" width="256" height="256" alt=""><a href="/voyagent/">Voyagent</a></h2>
+          <p>Forward a booking confirmation and it lands in the right trip, with live flight status, a map and your spending alongside.</p>
+          <ul class="facts">
+            <li><span class="legend">On</span> iPhone · iPad</li>
+            <li><span class="legend">Price</span> Free for 3 trips; Pro $4.99 a month or $39.99 a year</li>
+          </ul>
+          <div class="stores">
+            <a class="store is-unlit" data-store="voyagent.iphone" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span><small>iPhone &amp; iPad · free</small><b>App Store</b></span></a>
+          </div>
+        </div>
+      </div>
+    </article>
   </section>
 
   <section class="section">
     <div class="maker">
       <div class="section-head" style="margin:0">
         <h2>A one-person software shop.</h2>
-        <p>SquarePegIT is the name behind Stash and Snapper. Each app is built to work the same way on Windows and Mac, so moving between computers doesn't mean learning a tool twice.</p>
-        <p>Both are sold only through the Microsoft Store and Apple's App Store, so installing, updating and refunds work the way you already know.</p>
+        <p>SquarePegIT is the name behind Stash, Snapper and Voyagent. Stash and Snapper are built to work the same way on Windows and Mac, so moving between computers doesn't mean learning a tool twice.</p>
+        <p>Every app is sold only through the Microsoft Store and Apple's App Store, so installing, updating and refunds work the way you already know.</p>
       </div>
       <ul class="promises">
         <li><span class="legend">Account</span><span>None needed. Nothing to sign up for or sign in to.</span></li>
         <li><span class="legend">Tracking</span><span>No ads, analytics or tracking.</span></li>
-        <li><span class="legend">Your data</span><span>Your clips and captures stay on your devices, or in your own iCloud or OneDrive if you sync.</span></li>
-        <li><span class="legend">Price</span><span>Pay once. No subscription.</span></li>
+        <li><span class="legend">Your data</span><span>Your clips, captures and trips stay on your devices, or in your own iCloud or OneDrive if you sync. Voyagent's Pro features send our server only what they need.</span></li>
+        <li><span class="legend">Price</span><span>Stash and Snapper: pay once, no subscription. Voyagent: free, with an optional Pro subscription.</span></li>
       </ul>
     </div>
   </section>
@@ -124,6 +146,7 @@
     <nav aria-label="Footer">
       <a href="/stash/">Stash</a>
       <a href="/snapper/">Snapper</a>
+      <a href="/voyagent/">Voyagent</a>
       <a href="/support/">Support</a>
       <a href="/privacy/stash/">Stash privacy</a>
       <a href="/privacy/snapper/">Snapper privacy</a>
@@ -132,6 +155,6 @@
     </nav>
   </div>
 </footer>
-<script src="/assets/site.js?v=202612121657"></script>
+<script src="/assets/site.js?v=202612121848"></script>
 </body>
 </html>

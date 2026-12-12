@@ -37,6 +37,8 @@
   --stash-fill: #6b3fe0;
   --snap: #c41d50;
   --snap-fill: #e0245e;
+  --voy: #0b5f59;           /* Voyagent teal, from its icon */
+  --voy-fill: #0e6e68;
   --on-fill: #ffffff;
 
   --r-sheet: 22px;
@@ -62,6 +64,7 @@
   --spit: #ff8a3d;
   --stash: #a98dff;
   --snap: #ff6f93;
+  --voy: #5fd0c3;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -81,6 +84,7 @@
     --spit: #ff8a3d;
     --stash: #a98dff;
     --snap: #ff6f93;
+    --voy: #5fd0c3;
   }
 }
 
@@ -189,6 +193,10 @@ a.cap:hover, button.cap:hover { border-color: var(--rule-strong); }
 .key.is-down { transform: translateY(5px); box-shadow: 0 2px 0 var(--cap-skirt), 0 3px 6px -3px var(--shade); }
 .key[data-tint="stash"] { color: var(--stash); }
 .key[data-tint="snap"] { color: var(--snap); }
+.key[data-tint="voy"] { color: var(--voy); }
+/* a printed key: shows the one action, nothing to press on the page */
+.key--still { cursor: default; }
+.key svg { width: 1.6em; height: 1.6em; }
 
 .keyset { display: flex; align-items: center; gap: clamp(8px, 1.2vw, 14px); flex-wrap: wrap; }
 .keyset[hidden] { display: none; }
@@ -214,6 +222,12 @@ a.cap:hover, button.cap:hover { border-color: var(--rule-strong); }
 }
 .slot--stash .band { background: var(--stash-fill); }
 .slot--snap .band { background: var(--snap-fill); }
+.slot--voy .band { background: var(--voy-fill); }
+/* Voyagent runs the full width under the two desktop slots */
+.slot--voy { grid-column: 1 / -1; border-top: 1px dashed var(--rule-strong); }
+.slot--voy .slot-body { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px 48px; align-items: center; }
+.slot--voy .slot-main { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.slot--voy .slot-body .stores { margin-top: 0; }
 .band .legend { font-size: 0.8125rem; }
 .slot-body { padding: 22px 40px 26px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; flex: 1; }
 .slot-body .stores { margin-top: auto; padding-top: 4px; }
@@ -303,6 +317,8 @@ main { display: block; }
 .reel { display: grid; grid-auto-flow: column; grid-auto-columns: min(78%, 760px); gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 18px; margin-inline: -4px; }
 .reel figure { margin: 0; scroll-snap-align: start; }
 .reel img { border-radius: 14px; border: 1px solid var(--rule); box-shadow: 0 20px 40px -28px var(--shade); }
+.reel--phone { grid-auto-columns: min(62%, 280px); }
+.reel--phone img { border-radius: 28px; }
 .reel figcaption { margin-top: 10px; color: var(--ink-2); font-size: 0.9375rem; }
 .sample-note { color: var(--ink-2); font-size: 0.8125rem; margin-top: 4px; }
 
@@ -432,6 +448,7 @@ main { display: block; }
 @media (max-width: 960px) {
   .template { grid-template-columns: 1fr; }
   .slot--snap { border-left: 0; border-top: 1px dashed var(--rule-strong); }
+  .slot--voy .slot-body { grid-template-columns: 1fr; }
   .template-top { padding-inline: 22px; }
   .band { padding-inline: 22px; }
   .slot-body { padding: 24px 22px 28px; }

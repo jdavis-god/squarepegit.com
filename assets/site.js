@@ -4,7 +4,8 @@ const STORES = {
   "stash.mac": "",
   "stash.iphone": "https://apps.apple.com/app/id6845277029",
   "snapper.microsoft": "",
-  "snapper.mac": ""
+  "snapper.mac": "",
+  "voyagent.iphone": ""   /* live after App Review: https://apps.apple.com/app/id6846542080 */
 };
 
 (() => {

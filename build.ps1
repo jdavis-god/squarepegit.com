@@ -22,6 +22,7 @@ function Layout([string]$title, [string]$desc, [string]$path, [string]$body, [st
   $nav = @(
     @{ href = '/stash/'; name = 'Stash' },
     @{ href = '/snapper/'; name = 'Snapper' },
+    @{ href = '/voyagent/'; name = 'Voyagent' },
     @{ href = '/support/'; name = 'Support' }
   ) | ForEach-Object {
     $cur = if ($_.name -eq $current) { ' aria-current="page"' } else { '' }
@@ -71,6 +72,7 @@ $body
     <nav aria-label="Footer">
       <a href="/stash/">Stash</a>
       <a href="/snapper/">Snapper</a>
+      <a href="/voyagent/">Voyagent</a>
       <a href="/support/">Support</a>
       <a href="/privacy/stash/">Stash privacy</a>
       <a href="/privacy/snapper/">Snapper privacy</a>
@@ -106,9 +108,10 @@ function Policy([string[]]$files) {
 }
 
 $pages = @(
-  @{ out = 'index.html'; path = '/'; title = 'SquarePegIT: small tools you reach with one key'; desc = 'SquarePegIT makes Stash, a clipboard manager, and Snapper, a screenshot and screen recording tool, for Windows and Mac.'; file = 'home.html'; cur = '' },
+  @{ out = 'index.html'; path = '/'; title = 'SquarePegIT: small tools you reach with one key'; desc = 'SquarePegIT makes Stash, a clipboard manager, and Snapper, a screenshot and screen recording tool, for Windows and Mac, and Voyagent, a trip organizer for iPhone and iPad.'; file = 'home.html'; cur = '' },
   @{ out = 'stash/index.html'; path = '/stash/'; title = 'Stash: clipboard history for Windows, Mac and iPhone'; desc = 'Stash keeps everything you copy. Press Ctrl+Shift+V to search, pin and paste it again. Syncs between Windows, Mac and iPhone through your iCloud.'; file = 'stash.html'; cur = 'Stash' },
   @{ out = 'snapper/index.html'; path = '/snapper/'; title = 'Snapper: screenshots, markup and screen recording'; desc = 'Snapper captures an area, window or whole screen from one key, then lets you mark it up, pin it or record video. For Windows and Mac.'; file = 'snapper.html'; cur = 'Snapper' },
+  @{ out = 'voyagent/index.html'; path = '/voyagent/'; title = 'Voyagent: your trips on iPhone and iPad'; desc = 'Forward a booking confirmation to Voyagent and it lands in the right trip, with live flight status, a map, documents and spending. For iPhone and iPad.'; file = 'voyagent.html'; cur = 'Voyagent' },
   @{ out = 'support/index.html'; path = '/support/'; title = 'Support | SquarePegIT'; desc = 'Get help with Stash, Snapper, Wordnook and Voyagent, or email support@squarepegit.com.'; file = 'support.html'; cur = 'Support' },
   @{ out = '404.html'; path = '/404.html'; title = 'Page not found | SquarePegIT'; desc = 'That page is not here.'; file = '404.html'; cur = '' }
 )

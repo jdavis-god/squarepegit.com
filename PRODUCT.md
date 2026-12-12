@@ -16,7 +16,7 @@ Everyday power users on Windows and Mac (and iPhone for Stash) who buy small, po
 
 ## Product Purpose
 
-The home of SquarePegIT, the one-person software publisher behind Stash and Snapper, and where future SquarePegIT software will launch. It presents each app, sends visitors to the official stores to get it, and hosts each app's privacy policy and the support page the stores require. Success: a visitor understands an app in seconds and taps a store button; reviewers find a clear, public privacy policy.
+The home of SquarePegIT, the one-person software publisher behind Stash, Snapper and Voyagent (a trip organizer for iPhone and iPad), and where future SquarePegIT software will launch. It presents each app, sends visitors to the official stores to get it, and hosts each app's privacy policy and the support page the stores require. Success: a visitor understands an app in seconds and taps a store button; reviewers find a clear, public privacy policy.
 
 ## Positioning
 
@@ -47,6 +47,8 @@ Small, carefully made utilities that work the same on Windows and Mac. Stash is 
 - Snapper screenshots: Snapper/SnapperWin/store/screenshots (Windows), Snapper/AppStore/screenshots (Mac).
 - App icons in each repo.
 - No testimonials, reviews, customer counts, press or ratings exist. None may be invented.
+
+- Voyagent (added 12 Dec 2026): iPhone and iPad, iOS 18+. Free for 3 upcoming trips; Voyagent Pro $4.99/month or $39.99/year with a 1-week trial on yearly. Unlike Stash and Snapper it is a subscription and has a server for its Pro features (forwarded emails, AI, flight status, shared trip links); trips themselves live in the user's iCloud. App Store id 6846542080, in App Review: its button stays unlit until approval.
 
 ## Product Principles
 
