@@ -108,7 +108,7 @@ $pages = @(
   @{ out = 'index.html'; path = '/'; title = 'SquarePegIT: small tools you reach with one key'; desc = 'SquarePegIT makes Stash, a clipboard manager, and Snapper, a screenshot and screen recording tool, for Windows and Mac.'; file = 'home.html'; cur = '' },
   @{ out = 'stash/index.html'; path = '/stash/'; title = 'Stash: clipboard history for Windows, Mac and iPhone'; desc = 'Stash keeps everything you copy. Press Ctrl+Shift+V to search, pin and paste it again. Syncs between Windows, Mac and iPhone through your iCloud.'; file = 'stash.html'; cur = 'Stash' },
   @{ out = 'snapper/index.html'; path = '/snapper/'; title = 'Snapper: screenshots, markup and screen recording'; desc = 'Snapper captures an area, window or whole screen from one key, then lets you mark it up, pin it or record video. For Windows and Mac.'; file = 'snapper.html'; cur = 'Snapper' },
-  @{ out = 'support/index.html'; path = '/support/'; title = 'Support | SquarePegIT'; desc = 'Get help with Stash and Snapper, or email support@squarepegit.com.'; file = 'support.html'; cur = 'Support' },
+  @{ out = 'support/index.html'; path = '/support/'; title = 'Support | SquarePegIT'; desc = 'Get help with Stash, Snapper and Wordnook, or email support@squarepegit.com.'; file = 'support.html'; cur = 'Support' },
   @{ out = '404.html'; path = '/404.html'; title = 'Page not found | SquarePegIT'; desc = 'That page is not here.'; file = '404.html'; cur = '' }
 )
 foreach ($p in $pages) { Write-Page $p.out (Layout $p.title $p.desc $p.path (Expand $p.file) $p.cur) }
