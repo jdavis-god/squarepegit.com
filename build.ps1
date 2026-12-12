@@ -74,6 +74,7 @@ $body
       <a href="/support/">Support</a>
       <a href="/privacy/stash/">Stash privacy</a>
       <a href="/privacy/snapper/">Snapper privacy</a>
+      <a href="/privacy/wordnook/">Wordnook privacy</a>
     </nav>
   </div>
 </footer>
@@ -112,8 +113,10 @@ $pages = @(
 )
 foreach ($p in $pages) { Write-Page $p.out (Layout $p.title $p.desc $p.path (Expand $p.file) $p.cur) }
 
-$policyNav = '<nav class="policy-tabs" aria-label="Privacy policies"><a class="cap cap--sm" href="/privacy/stash/"{0}>Stash</a><a class="cap cap--sm" href="/privacy/snapper/"{1}>Snapper</a></nav>'
-$stashBody = "<div class=""wrap""><article class=""prose""><h1>Stash privacy policy</h1><p>Stash keeps your clipboard history on your devices and in your own iCloud or OneDrive. SquarePegIT never receives it. The details for each platform are below.</p>$($policyNav -f ' aria-current="page"', '')$(Policy @('stash-windows.md', 'stash-mac-ios.md'))</article></div>"
+$policyNav = '<nav class="policy-tabs" aria-label="Privacy policies"><a class="cap cap--sm" href="/privacy/stash/"{0}>Stash</a><a class="cap cap--sm" href="/privacy/snapper/"{1}>Snapper</a><a class="cap cap--sm" href="/privacy/wordnook/"{2}>Wordnook</a></nav>'
+$stashBody = "<div class=""wrap""><article class=""prose""><h1>Stash privacy policy</h1><p>Stash keeps your clipboard history on your devices and in your own iCloud or OneDrive. SquarePegIT never receives it. The details for each platform are below.</p>$($policyNav -f ' aria-current="page"', '', '')$(Policy @('stash-windows.md', 'stash-mac-ios.md'))</article></div>"
 Write-Page 'privacy/stash/index.html' (Layout 'Stash privacy policy | SquarePegIT' 'How Stash handles your clipboard history on Windows, Mac and iPhone.' '/privacy/stash/' $stashBody '')
-$snapBody = "<div class=""wrap""><article class=""prose""><h1>Snapper privacy policy</h1><p>Snapper keeps your screenshots and recordings on your computer. SquarePegIT never receives them. The details for each platform are below.</p>$($policyNav -f '', ' aria-current="page"')$(Policy @('snapper-windows.md', 'snapper-mac.md'))</article></div>"
+$snapBody = "<div class=""wrap""><article class=""prose""><h1>Snapper privacy policy</h1><p>Snapper keeps your screenshots and recordings on your computer. SquarePegIT never receives them. The details for each platform are below.</p>$($policyNav -f '', ' aria-current="page"', '')$(Policy @('snapper-windows.md', 'snapper-mac.md'))</article></div>"
 Write-Page 'privacy/snapper/index.html' (Layout 'Snapper privacy policy | SquarePegIT' 'How Snapper handles your screenshots and recordings on Windows and Mac.' '/privacy/snapper/' $snapBody '')
+$wordBody = "<div class=""wrap""><article class=""prose""><h1>Wordnook privacy policy</h1><p>Wordnook keeps your game progress on your device. Its ads come from Google AdMob, which collects some device data to show them, and a one-time purchase turns them off. The details are below.</p>$($policyNav -f '', '', ' aria-current="page"')$(Policy @('wordnook-ios.md'))</article></div>"
+Write-Page 'privacy/wordnook/index.html' (Layout 'Wordnook privacy policy | SquarePegIT' 'How Wordnook, the cozy word game for iPhone, handles your information and its ads.' '/privacy/wordnook/' $wordBody '')
