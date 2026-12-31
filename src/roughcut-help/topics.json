@@ -1,0 +1,82 @@
+[
+ {
+  "id": "first-video",
+  "title": "Your first video",
+  "summary": "From an empty app to a finished video, in four steps."
+ },
+ {
+  "id": "what-you-need",
+  "title": "What your PC needs",
+  "summary": "Windows version, disk space, graphics card and what works without one."
+ },
+ {
+  "id": "recording",
+  "title": "Record a session",
+  "summary": "Starting, watching the levels, stopping, and what the warnings mean."
+ },
+ {
+  "id": "equipment",
+  "title": "Displays, capture cards and your mic",
+  "summary": "Choosing what to record, testing it, and getting your voice in time with the picture."
+ },
+ {
+  "id": "drafts",
+  "title": "Make a draft",
+  "summary": "Picking a recording, telling RoughCut about the game, and what it does while it works."
+ },
+ {
+  "id": "kill-feed",
+  "title": "Set up the kill feed",
+  "summary": "Showing RoughCut where a shooter lists kills, so it finds every fight you won."
+ },
+ {
+  "id": "review",
+  "title": "Review the moments",
+  "summary": "Swapping, trimming, pinning and adding moments, and choosing which types go in."
+ },
+ {
+  "id": "timeline",
+  "title": "Edit the timeline",
+  "summary": "Splitting, trimming, reordering, joins, titles, music and the end card."
+ },
+ {
+  "id": "shorts",
+  "title": "Make a Short",
+  "summary": "Turning one moment into an upright video of up to 60 seconds."
+ },
+ {
+  "id": "finish",
+  "title": "Finish and post the video",
+  "summary": "Title, description, chapters, style, music, and getting it onto YouTube."
+ },
+ {
+  "id": "ai-helper",
+  "title": "Choose an AI helper",
+  "summary": "The free AI on your PC, or Claude or ChatGPT with your own key, and what each costs."
+ },
+ {
+  "id": "learned",
+  "title": "What RoughCut learns",
+  "summary": "How it picks up your habits, and how to correct or clear them."
+ },
+ {
+  "id": "storage",
+  "title": "Folders and disk space",
+  "summary": "Where your files are, and how to move them to another disk."
+ },
+ {
+  "id": "privacy",
+  "title": "Privacy",
+  "summary": "What stays on your PC, and the only things that can leave it."
+ },
+ {
+  "id": "keyboard",
+  "title": "Keyboard shortcuts",
+  "summary": "Every key, screen by screen."
+ },
+ {
+  "id": "trouble",
+  "title": "Fix a problem",
+  "summary": "Black pictures, missing sound, fights that were not found, and other trouble."
+ }
+]

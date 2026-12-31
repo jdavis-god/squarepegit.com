@@ -5,6 +5,7 @@ const STORES = {
   "stash.iphone": "https://apps.apple.com/app/id6845277029",
   "snapper.microsoft": "",
   "snapper.mac": "",
+  "roughcut.microsoft": "",
   "voyagent.iphone": ""   /* live after App Review: https://apps.apple.com/app/id6846542080 */
 };
 
@@ -116,4 +117,49 @@ const STORES = {
   });
   /* Windows only reports Print Screen on key up */
   document.addEventListener("keyup", e => { if (e.key === "PrintScreen" && onPage("snapper")) open("snapper"); });
+})();
+
+/* ---- RoughCut help: search, and answers opened by their link ---- */
+(() => {
+  const opened = () => { const d = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (d?.matches("details")) { d.open = true; d.scrollIntoView(); } };
+  opened(); addEventListener("hashchange", opened);
+
+  const input = document.querySelector(".help-search input");
+  if (!input) return;
+  const list = document.getElementById("found"), count = document.getElementById("found-count"), all = document.getElementById("all-topics");
+  let index, later;
+  const node = (tag, text, props = {}) => Object.assign(document.createElement(tag), { textContent: text }, props);
+  /* every word has to be there; titles count most, then headings, then the text */
+  function search(text) {
+    const words = text.toLowerCase().split(/\s+/).filter(Boolean), hits = [];
+    for (const t of index) for (const [at, head, body] of t.parts) {
+      const a = t.title.toLowerCase(), b = head.toLowerCase(), c = body.toLowerCase();
+      if (words.every(w => a.includes(w) || b.includes(w) || c.includes(w)))
+        hits.push({ t, at, head, body, from: Math.max(...words.map(w => c.indexOf(w))), points: words.reduce((n, w) => n + (b.includes(w) ? 6 : 0) + (a.includes(w) ? (at ? 1 : 5) : 0) + (c.includes(w) ? 1 : 0), 0) });
+    }
+    return hits.sort((x, y) => y.points - x.points).slice(0, 12);
+  }
+  async function run() {
+    const text = input.value.trim();
+    history.replaceState(null, "", text ? "?q=" + encodeURIComponent(text) : location.pathname);
+    all.hidden = !!text; list.hidden = !text;
+    if (!text) { count.textContent = ""; return; }
+    try { index ??= await (await fetch("/assets/roughcut-help.json")).json(); }
+    catch { list.replaceChildren(node("li", "The search did not load. All topics are listed below.")); all.hidden = false; return; }
+    if (input.value.trim() !== text) return;
+    const hits = search(text);
+    count.textContent = hits.length ? hits.length + (hits.length === 1 ? " result" : " results") : "Nothing found";
+    if (!hits.length) { list.replaceChildren(node("li", `Nothing found for “${text}”. Try one word, such as mic, music or black. All topics are listed below.`)); all.hidden = false; return; }
+    list.replaceChildren(...hits.map(x => {
+      const li = document.createElement("li"), from = x.from < 70 ? 0 : x.body.indexOf(" ", x.from - 60) + 1, long = x.body.length > from + 150;
+      li.append(node("a", x.head || x.t.title, { href: `/roughcut/help/${x.t.id}/${x.at ? "#" + x.at : ""}` }));
+      if (x.head) li.append(node("span", x.t.title));
+      li.append(node("p", (from ? "… " : "") + (long ? x.body.slice(from, from + 150).replace(/\s+\S*$/, "") + " …" : x.body.slice(from))));
+      return li;
+    }));
+  }
+  input.addEventListener("input", () => { clearTimeout(later); later = setTimeout(run, 120); });
+  input.form.addEventListener("submit", e => { e.preventDefault(); run(); });
+  input.value = new URLSearchParams(location.search).get("q") || "";
+  if (input.value) run();
 })();

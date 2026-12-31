@@ -228,7 +228,7 @@ Cool keyboard greys and charcoals carry everything; three legend colours code th
 - **On Fill** (on-fill): white legends on the product bands and the white logo plate.
 
 ### Named Rules
-**The Legend Code Rule.** Orange is SquarePegIT, violet is Stash, coral-raspberry is Snapper, teal is Voyagent (from its icon). Voyagent has no keyboard shortcut, so its well holds a printed, non-pressable Forward key (`.key--still`) for its one action, forwarding a confirmation. A product colour appears only on that product's keys, bands, labels and diagrams; never borrow one product's colour for another or for generic emphasis.
+**The Legend Code Rule.** Orange is SquarePegIT, violet is Stash, coral-raspberry is Snapper, teal is Voyagent (from its icon), gold is RoughCut (from its icon). Gold is light, so its band carries dark legends (`--on-cut`) and its text form is the deeper `--cut`. Voyagent has no keyboard shortcut, so its well holds a printed, non-pressable Forward key (`.key--still`) for its one action, forwarding a confirmation. RoughCut's X is printed the same way, because it only works inside the app. A product colour appears only on that product's keys, bands, labels and diagrams; never borrow one product's colour for another or for generic emphasis.
 
 **The Ink-and-Fill Rule.** Every legend colour has a text-safe ink and a solid fill. Ink is for text on the deck and sheet and lightens in dark mode; fill is for solid areas carrying white legends and stays constant across themes.
 
@@ -326,6 +326,10 @@ The shortcut that summons each app, at real keyboard scale.
 
 ### Navigation
 - Logo on a white plate (12px corners, edge line and soft drop) at top-left; nav caps and the theme switch right-aligned, wrapping to a full row under 560px. Footer is a strong-rule top border with secondary-ink links that underline and darken on hover.
+
+### Help pages
+- Index: search field, then topic groups in two columns of hairline rows. Topic: a group list on the left (a fold-out on phones), one column of text on the right, current topic in the product's colour. Keys are small caps (`kbd.cap`).
+- The words come from the app's own repository, so edit them there, never in `src/roughcut-help/`.
 
 ### Lists and Q&A
 - Hairline-divided rows. Promise rows pair an orange label legend (min 92px) with plain text. Q&A summaries are 650 weight with an orange plus that becomes an en dash when open.

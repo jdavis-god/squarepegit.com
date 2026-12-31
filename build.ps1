@@ -23,6 +23,7 @@ function Layout([string]$title, [string]$desc, [string]$path, [string]$body, [st
     @{ href = '/stash/'; name = 'Stash' },
     @{ href = '/snapper/'; name = 'Snapper' },
     @{ href = '/voyagent/'; name = 'Voyagent' },
+    @{ href = '/roughcut/'; name = 'RoughCut' },
     @{ href = '/support/'; name = 'Support' }
   ) | ForEach-Object {
     $cur = if ($_.name -eq $current) { ' aria-current="page"' } else { '' }
@@ -73,11 +74,14 @@ $body
       <a href="/stash/">Stash</a>
       <a href="/snapper/">Snapper</a>
       <a href="/voyagent/">Voyagent</a>
+      <a href="/roughcut/">RoughCut</a>
+      <a href="/roughcut/help/">RoughCut help</a>
       <a href="/support/">Support</a>
       <a href="/privacy/stash/">Stash privacy</a>
       <a href="/privacy/snapper/">Snapper privacy</a>
       <a href="/privacy/wordnook/">Wordnook privacy</a>
       <a href="/privacy/voyagent/">Voyagent privacy</a>
+      <a href="/privacy/roughcut/">RoughCut privacy</a>
     </nav>
   </div>
 </footer>
@@ -108,21 +112,30 @@ function Policy([string[]]$files) {
 }
 
 $pages = @(
-  @{ out = 'index.html'; path = '/'; title = 'SquarePegIT: small tools you reach with one key'; desc = 'SquarePegIT makes Stash, a clipboard manager, and Snapper, a screenshot and screen recording tool, for Windows and Mac, and Voyagent, a trip organizer for iPhone and iPad.'; file = 'home.html'; cur = '' },
+  @{ out = 'index.html'; path = '/'; title = 'SquarePegIT: small tools you reach with one key'; desc = 'SquarePegIT makes Stash, a clipboard manager, and Snapper, a screenshot and screen recording tool, for Windows and Mac, Voyagent, a trip organizer for iPhone and iPad, and RoughCut, a gameplay video maker for Windows.'; file = 'home.html'; cur = '' },
   @{ out = 'stash/index.html'; path = '/stash/'; title = 'Stash: clipboard history for Windows, Mac and iPhone'; desc = 'Stash keeps everything you copy. Press Ctrl+Shift+V to search, pin and paste it again. Syncs between Windows, Mac and iPhone through your iCloud.'; file = 'stash.html'; cur = 'Stash' },
   @{ out = 'snapper/index.html'; path = '/snapper/'; title = 'Snapper: screenshots, markup and screen recording'; desc = 'Snapper captures an area, window or whole screen from one key, then lets you mark it up, pin it or record video. For Windows and Mac.'; file = 'snapper.html'; cur = 'Snapper' },
   @{ out = 'voyagent/index.html'; path = '/voyagent/'; title = 'Voyagent: your trips on iPhone and iPad'; desc = 'Forward a booking confirmation to Voyagent and it lands in the right trip, with live flight status, a map, documents and spending. For iPhone and iPad.'; file = 'voyagent.html'; cur = 'Voyagent' },
-  @{ out = 'support/index.html'; path = '/support/'; title = 'Support | SquarePegIT'; desc = 'Get help with Stash, Snapper, Wordnook and Voyagent, or email support@squarepegit.com.'; file = 'support.html'; cur = 'Support' },
+  @{ out = 'roughcut/index.html'; path = '/roughcut/'; title = 'RoughCut: gameplay videos from your sessions'; desc = 'RoughCut records your game and mic, finds the moments worth watching and makes a first cut for YouTube and Shorts. Its AI runs on your PC. For Windows.'; file = 'roughcut.html'; cur = 'RoughCut' },
+  @{ out = 'roughcut/help/index.html'; path = '/roughcut/help/'; title = 'RoughCut help'; desc = 'How to record, review, edit and finish gameplay videos with RoughCut, and how to fix common problems.'; file = 'roughcut-help/index.html'; cur = 'RoughCut' },
+  @{ out = 'support/index.html'; path = '/support/'; title = 'Support | SquarePegIT'; desc = 'Get help with Stash, Snapper, Wordnook, Voyagent and RoughCut, or email support@squarepegit.com.'; file = 'support.html'; cur = 'Support' },
   @{ out = '404.html'; path = '/404.html'; title = 'Page not found | SquarePegIT'; desc = 'That page is not here.'; file = '404.html'; cur = '' }
 )
+# RoughCut's help topics. src/roughcut-help is made in the RoughCut project by installer/help.py: change the text there, not here.
+$topics = Get-Content -Raw (Join-Path $src 'roughcut-help/topics.json') | ConvertFrom-Json
+foreach ($t in $topics) {
+  $pages += @{ out = "roughcut/help/$($t.id)/index.html"; path = "/roughcut/help/$($t.id)/"; title = "$($t.title) | RoughCut help"; desc = $t.summary; file = "roughcut-help/$($t.id).html"; cur = 'RoughCut' }
+}
 foreach ($p in $pages) { Write-Page $p.out (Layout $p.title $p.desc $p.path (Expand $p.file) $p.cur) }
 
-$policyNav = '<nav class="policy-tabs" aria-label="Privacy policies"><a class="cap cap--sm" href="/privacy/stash/"{0}>Stash</a><a class="cap cap--sm" href="/privacy/snapper/"{1}>Snapper</a><a class="cap cap--sm" href="/privacy/wordnook/"{2}>Wordnook</a><a class="cap cap--sm" href="/privacy/voyagent/"{3}>Voyagent</a></nav>'
-$stashBody = "<div class=""wrap""><article class=""prose""><h1>Stash privacy policy</h1><p>Stash keeps your clipboard history on your devices and in your own iCloud or OneDrive. SquarePegIT never receives it. The details for each platform are below.</p>$($policyNav -f ' aria-current="page"', '', '', '')$(Policy @('stash-windows.md', 'stash-mac-ios.md'))</article></div>"
+$policyNav = '<nav class="policy-tabs" aria-label="Privacy policies"><a class="cap cap--sm" href="/privacy/stash/"{0}>Stash</a><a class="cap cap--sm" href="/privacy/snapper/"{1}>Snapper</a><a class="cap cap--sm" href="/privacy/wordnook/"{2}>Wordnook</a><a class="cap cap--sm" href="/privacy/voyagent/"{3}>Voyagent</a><a class="cap cap--sm" href="/privacy/roughcut/"{4}>RoughCut</a></nav>'
+$stashBody = "<div class=""wrap""><article class=""prose""><h1>Stash privacy policy</h1><p>Stash keeps your clipboard history on your devices and in your own iCloud or OneDrive. SquarePegIT never receives it. The details for each platform are below.</p>$($policyNav -f ' aria-current="page"', '', '', '', '')$(Policy @('stash-windows.md', 'stash-mac-ios.md'))</article></div>"
 Write-Page 'privacy/stash/index.html' (Layout 'Stash privacy policy | SquarePegIT' 'How Stash handles your clipboard history on Windows, Mac and iPhone.' '/privacy/stash/' $stashBody '')
-$snapBody = "<div class=""wrap""><article class=""prose""><h1>Snapper privacy policy</h1><p>Snapper keeps your screenshots and recordings on your computer. SquarePegIT never receives them. The details for each platform are below.</p>$($policyNav -f '', ' aria-current="page"', '', '')$(Policy @('snapper-windows.md', 'snapper-mac.md'))</article></div>"
+$snapBody = "<div class=""wrap""><article class=""prose""><h1>Snapper privacy policy</h1><p>Snapper keeps your screenshots and recordings on your computer. SquarePegIT never receives them. The details for each platform are below.</p>$($policyNav -f '', ' aria-current="page"', '', '', '')$(Policy @('snapper-windows.md', 'snapper-mac.md'))</article></div>"
 Write-Page 'privacy/snapper/index.html' (Layout 'Snapper privacy policy | SquarePegIT' 'How Snapper handles your screenshots and recordings on Windows and Mac.' '/privacy/snapper/' $snapBody '')
-$wordBody = "<div class=""wrap""><article class=""prose""><h1>Wordnook privacy policy</h1><p>Wordnook keeps your game progress on your device. Its ads come from Google AdMob, which collects some device data to show them, and a one-time purchase turns them off. The details are below.</p>$($policyNav -f '', '', ' aria-current="page"', '')$(Policy @('wordnook-ios.md'))</article></div>"
+$wordBody = "<div class=""wrap""><article class=""prose""><h1>Wordnook privacy policy</h1><p>Wordnook keeps your game progress on your device. Its ads come from Google AdMob, which collects some device data to show them, and a one-time purchase turns them off. The details are below.</p>$($policyNav -f '', '', ' aria-current="page"', '', '')$(Policy @('wordnook-ios.md'))</article></div>"
 Write-Page 'privacy/wordnook/index.html' (Layout 'Wordnook privacy policy | SquarePegIT' 'How Wordnook, the cozy word game for iPhone, handles your information and its ads.' '/privacy/wordnook/' $wordBody '')
-$voyBody = "<div class=""wrap""><article class=""prose""><h1>Voyagent privacy policy</h1><p>Voyagent keeps your trips, documents and expenses on your devices and in your own iCloud. Our server only handles what you send it for a feature you use, and keeps as little as it can. The details are below.</p>$($policyNav -f '', '', '', ' aria-current="page"')$(Policy @('voyagent-ios.md'))</article></div>"
+$voyBody = "<div class=""wrap""><article class=""prose""><h1>Voyagent privacy policy</h1><p>Voyagent keeps your trips, documents and expenses on your devices and in your own iCloud. Our server only handles what you send it for a feature you use, and keeps as little as it can. The details are below.</p>$($policyNav -f '', '', '', ' aria-current="page"', '')$(Policy @('voyagent-ios.md'))</article></div>"
 Write-Page 'privacy/voyagent/index.html' (Layout 'Voyagent privacy policy | SquarePegIT' 'How Voyagent, the travel organizer for iPhone, handles your trips and information.' '/privacy/voyagent/' $voyBody '')
+$cutBody = "<div class=""wrap""><article class=""prose""><h1>RoughCut privacy policy</h1><p>RoughCut keeps your recordings and videos on your PC. Text about a session goes to Claude or ChatGPT only if you connect one and press Send. The details are below.</p>$($policyNav -f '', '', '', '', ' aria-current="page"')$(Policy @('roughcut-windows.md'))</article></div>"
+Write-Page 'privacy/roughcut/index.html' (Layout 'RoughCut privacy policy | SquarePegIT' 'How RoughCut, the gameplay video maker for Windows, handles your recordings and information.' '/privacy/roughcut/' $cutBody '')
