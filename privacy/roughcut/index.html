@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/img/favicon.png" type="image/png">
 <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=202701011332">
+<link rel="stylesheet" href="/assets/site.css?v=202701011702">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
@@ -40,7 +40,7 @@
 <p>Last updated: 1 January 2027</p>
 <p>RoughCut is an app for Windows that records gameplay and turns it into edited videos, published by SquarePegIT.</p>
 <h3 id="the-short-version">The short version</h3>
-<p>RoughCut keeps your recordings, videos and everything it learns on your PC. It has no account, and no analytics, advertising or tracking. SquarePegIT receives none of your recordings, videos or text. Text about a session leaves your PC only if you choose Claude or ChatGPT as your AI helper and press Send.</p>
+<p>RoughCut keeps your recordings, videos and everything it learns on your PC. It has no account, and no analytics, advertising or tracking. SquarePegIT receives none of your recordings, videos or text. Text about a session leaves your PC only if you choose Claude or ChatGPT as your AI helper and press Send. A finished video leaves your PC only if you connect your YouTube channel and choose to upload it.</p>
 <h3 id="what-roughcut-accesses-and-why">What RoughCut accesses, and why</h3>
 <ul>
 <li><strong>Your screen or capture card.</strong> Only while you record or test your equipment. When you record a display, everything on it is in the recording, including notifications and chat. The file is saved in the folder you choose.</li>
@@ -59,12 +59,26 @@
 <li><strong>Your key.</strong> It is encrypted for your Windows account, kept on your PC, and sent only to the company it belongs to. You can remove it in Settings.</li>
 </ul>
 <p>What the company does with the text is covered by your agreement with it and its privacy policy: <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> or <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>.</p>
+<h3 id="if-you-connect-youtube">If you connect YouTube</h3>
+<p>RoughCut can upload finished videos to your own YouTube channel. It uses YouTube API Services for this. It is off until you connect your channel.</p>
+<ul>
+<li><strong>Signing in.</strong> You sign in on Google's page in your browser. RoughCut never sees your password. Google gives RoughCut a sign-in token, which is encrypted for your Windows account, kept on your PC and sent only to Google.</li>
+<li><strong>What is sent.</strong> The videos and Shorts you choose to upload, with their title, description and your answer on whether they are made for children. They go straight from your PC to YouTube. This includes videos made by the overnight queue, if you tick uploading for it.</li>
+<li><strong>Who can see them.</strong> Every video goes up as private. It becomes unlisted or public only when you choose that in RoughCut or on YouTube.</li>
+<li><strong>What RoughCut reads.</strong> The name and ID of your channel, and the title, description, visibility and processing state of videos that RoughCut uploaded. It keeps the channel's name and ID and a list of these uploads on your PC. It reads them again or removes them within 30 days.</li>
+<li><strong>What RoughCut does with it.</strong> Only what you see in the app: upload, show how an upload stands, and change the title, description and visibility when you ask. It does not delete videos on YouTube, and it does not read comments, ratings or other videos.</li>
+<li><strong>Who receives it.</strong> Google, and nobody else. SquarePegIT receives none of it. It is not sold, used for advertising or used to train AI.</li>
+<li><strong>Taking it back.</strong> Press Disconnect in Settings, under YouTube. RoughCut then takes back its permission at Google and deletes the sign-in, the channel's name and the list of uploads from your PC. You can also remove the permission in your <a href="https://myaccount.google.com/permissions">Google account</a>. Videos already on YouTube stay there until you delete them.</li>
+</ul>
+<p>By uploading you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's use of your data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. RoughCut's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h3 id="if-you-turn-on-ai-control">If you turn on AI control</h3>
+<p>You can let an AI app on your PC, such as Claude or ChatGPT, work RoughCut for you. This is off until you turn it on. The AI app then sees file names, dates, lengths, games and progress. It never sees your videos, what was said, or your keys, and it cannot upload, delete or change settings. Starting a recording has its own switch. If the AI app works online, its company receives what the app sees, and that company's privacy policy applies.</p>
 <h3 id="downloading-the-ai-models">Downloading the AI models</h3>
 <p>If your installer came without the AI models, RoughCut offers to download them and starts only after you agree. They come from Hugging Face and Ollama, which see your internet address and hand the files over through their own hosting companies. Nothing about you, your games or your videos is sent. Their own privacy policies apply: <a href="https://huggingface.co/privacy">Hugging Face</a> and <a href="https://ollama.com/privacy">Ollama</a>.</p>
 <h3 id="looking-for-updates">Looking for updates</h3>
 <p>Once a day RoughCut asks squarepegit.com for the newest version number, and downloads an update only when you press the button. Nothing about you, your games or your videos is sent. Like any website visit, the request shows your internet address to the company that hosts our website, GitHub. You can turn this off in Settings, under Storage and PC.</p>
 <h3 id="other-people-in-your-recordings">Other people in your recordings</h3>
-<p>Recordings can hold the voices of friends and the names of other players. They stay on your PC until you post or share a video yourself. RoughCut does not upload videos.</p>
+<p>Recordings can hold the voices of friends and the names of other players. They stay on your PC until you post, upload or share a video yourself.</p>
 <h3 id="keeping-and-deleting">Keeping and deleting</h3>
 <p>Recordings and videos stay in your folders until you delete them. Drafts, settings and what RoughCut learned are in its app data on your PC. You can delete drafts under Sessions and clear what it learned in Settings.</p>
 <h3 id="children">Children</h3>
@@ -93,6 +107,6 @@
     </nav>
   </div>
 </footer>
-<script src="/assets/site.js?v=202701011332"></script>
+<script src="/assets/site.js?v=202701011702"></script>
 </body>
 </html>

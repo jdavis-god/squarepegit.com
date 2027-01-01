@@ -83,5 +83,20 @@
   "id": "licences",
   "title": "Licences",
   "summary": "The software by others that RoughCut uses."
+ },
+ {
+  "id": "overnight",
+  "title": "Overnight",
+  "summary": "Turning a whole day of recordings into videos and Shorts while you sleep."
+ },
+ {
+  "id": "ai-control",
+  "title": "AI control",
+  "summary": "Letting Claude, ChatGPT or an AI on your PC work RoughCut for you."
+ },
+ {
+  "id": "youtube",
+  "title": "YouTube upload",
+  "summary": "Sending a finished video or Short to your channel, and choosing who can see it."
  }
 ]
