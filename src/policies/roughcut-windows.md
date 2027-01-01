@@ -5,7 +5,7 @@ Last updated: 31 December 2026
 RoughCut is an app for Windows that records gameplay and turns it into edited videos, published by SquarePegIT.
 
 ### The short version
-RoughCut keeps your recordings, videos and everything it learns on your PC. It has no account, and no analytics, advertising or tracking. SquarePegIT receives nothing from it. Text about a session leaves your PC only if you choose Claude or ChatGPT as your AI helper and press Send.
+RoughCut keeps your recordings, videos and everything it learns on your PC. It has no account, and no analytics, advertising or tracking. SquarePegIT receives none of your recordings, videos or text. Text about a session leaves your PC only if you choose Claude or ChatGPT as your AI helper and press Send.
 
 ### What RoughCut accesses, and why
 - **Your screen or capture card.** Only while you record or test your equipment. When you record a display, everything on it is in the recording, including notifications and chat. The file is saved in the folder you choose.
@@ -24,6 +24,9 @@ You can connect the AI service of Anthropic (Claude) or OpenAI (ChatGPT) with yo
 - **Your key.** It is encrypted for your Windows account, kept on your PC, and sent only to the company it belongs to. You can remove it in Settings.
 
 What the company does with the text is covered by your agreement with it and its privacy policy: [Anthropic](https://www.anthropic.com/legal/privacy) or [OpenAI](https://openai.com/policies/privacy-policy/).
+
+### Looking for updates
+Once a day RoughCut asks squarepegit.com for the newest version number, and downloads an update only when you press the button. Nothing about you, your games or your videos is sent. Like any website visit, the request shows your internet address to the company that hosts our website, GitHub. You can turn this off in Settings, under Storage and PC.
 
 ### Other people in your recordings
 Recordings can hold the voices of friends and the names of other players. They stay on your PC until you post or share a video yourself. RoughCut does not upload videos.
