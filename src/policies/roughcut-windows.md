@@ -1,6 +1,6 @@
 ## RoughCut for Windows
 
-Last updated: 31 December 2026
+Last updated: 1 January 2027
 
 RoughCut is an app for Windows that records gameplay and turns it into edited videos, published by SquarePegIT.
 
@@ -24,6 +24,9 @@ You can connect the AI service of Anthropic (Claude) or OpenAI (ChatGPT) with yo
 - **Your key.** It is encrypted for your Windows account, kept on your PC, and sent only to the company it belongs to. You can remove it in Settings.
 
 What the company does with the text is covered by your agreement with it and its privacy policy: [Anthropic](https://www.anthropic.com/legal/privacy) or [OpenAI](https://openai.com/policies/privacy-policy/).
+
+### Downloading the AI models
+If your installer came without the AI models, RoughCut offers to download them and starts only after you agree. They come from Hugging Face and Ollama, which see your internet address and hand the files over through their own hosting companies. Nothing about you, your games or your videos is sent. Their own privacy policies apply: [Hugging Face](https://huggingface.co/privacy) and [Ollama](https://ollama.com/privacy).
 
 ### Looking for updates
 Once a day RoughCut asks squarepegit.com for the newest version number, and downloads an update only when you press the button. Nothing about you, your games or your videos is sent. Like any website visit, the request shows your internet address to the company that hosts our website, GitHub. You can turn this off in Settings, under Storage and PC.

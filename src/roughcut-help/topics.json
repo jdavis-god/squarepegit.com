@@ -78,5 +78,10 @@
   "id": "trouble",
   "title": "Fix a problem",
   "summary": "Black pictures, missing sound, fights that were not found, and other trouble."
+ },
+ {
+  "id": "licences",
+  "title": "Licences",
+  "summary": "The software by others that RoughCut uses."
  }
 ]
